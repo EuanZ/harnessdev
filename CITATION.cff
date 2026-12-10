@@ -15,10 +15,10 @@ keywords:
   - self-evolving-agents
   - harbor
 authors:
-  - family-names: "Wu"
-    given-names: "Yuhao"
   - family-names: "Zhang"
     given-names: "Jingyuan"
+  - family-names: "Wu"
+    given-names: "Yuhao"
   - family-names: "Shi"
     given-names: "Jiajun"
   - family-names: "Lei"
@@ -57,10 +57,10 @@ preferred-citation:
   type: article
   title: "HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?"
   authors:
-    - family-names: "Wu"
-      given-names: "Yuhao"
     - family-names: "Zhang"
       given-names: "Jingyuan"
+    - family-names: "Wu"
+      given-names: "Yuhao"
     - family-names: "Shi"
       given-names: "Jiajun"
     - family-names: "Lei"
