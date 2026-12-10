@@ -222,6 +222,8 @@ experiments/               example experiment files
 
 ## Citation
 
+Machine-readable citation metadata is available in [`CITATION.cff`](CITATION.cff).
+
 ```bibtex
 @misc{zhang2026harnessdev,
   title         = {HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?},
