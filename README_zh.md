@@ -236,3 +236,7 @@ experiments/               示例实验配置
 ## 许可证
 
 [Apache License 2.0](LICENSE)。
+
+## 共同一作
+
+Jingyuan Zhang, Yuhao Wu, Jiajun Shi
