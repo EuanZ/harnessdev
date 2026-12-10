@@ -236,3 +236,7 @@ experiments/               example experiment files
 ## License
 
 [Apache License 2.0](LICENSE).
+
+## Co-First Authors
+
+Jingyuan Zhang, Yuhao Wu, Jiajun Shi
